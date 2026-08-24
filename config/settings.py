@@ -9,11 +9,10 @@ class Settings(BaseSettings):
 
     # Groq configuration
     groq_api_key: str = Field(alias="GROQ_API_KEY")
-    groq_model: str = Field(
-        default="llama-3.1-8b-instant",
-        alias="GROQ_MODEL",
-    )
-
+   groq_model: str = Field(
+    default="llama-3.3-70b-versatile",
+    alias="GROQ_MODEL",
+)
     # Embedding and Chroma configuration
     embedding_model: str = Field(
         default="sentence-transformers/all-MiniLM-L6-v2",
